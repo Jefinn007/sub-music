@@ -1,0 +1,28 @@
+
+name: Sub Music
+
+on:
+  workflow_dispatch:
+
+jobs:
+  start-bot:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar projeto
+        uses: actions/checkout@v4
+
+      - name: Instalar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Instalar dependências
+        run: npm install
+
+      - name: Iniciar Sub Music
+        run: npm start
+        env:
+          BOT_KEY: ${{ secrets.BOT_KEY }}
+          BOT_SECRET: ${{ secrets.BOT_SECRET }}
+          CORE_SERVER_URL: ${{ secrets.CORE_SERVER_URL }}
