@@ -1,0 +1,24 @@
+
+.env
+node_modules/
+*.log
+```
+
+5. Toque em **Commit changes**.
+
+### Passo 6 — Conferir os arquivos
+
+Seu repositório deve estar assim:
+
+```text
+sub-music/
+├── bot.js
+├── package.json
+├── Dockerfile
+├── .gitignore
+└── README.md
+```
+
+**Me avise quando terminar.**
+
+Depois vamos configurar a conexão com a Tusile. Ainda não coloque sua chave ou segredo em nenhum arquivo público.
