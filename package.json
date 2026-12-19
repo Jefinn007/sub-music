@@ -1,0 +1,13 @@
+
+{
+  "name": "sub-music",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "@tusile/bot": "latest",
+    "@livekit/rtc-node": "latest"
+  }
+}
